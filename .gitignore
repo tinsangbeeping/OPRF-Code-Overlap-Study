@@ -1,0 +1,8 @@
+*.zip
+*.jsonl
+*.tmp
+.env*
+.ipynb_checkpoints/
+node_modules/
+CodePSI_v3_results/
+__pycache__/
