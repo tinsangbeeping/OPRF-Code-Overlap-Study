@@ -1,0 +1,9 @@
+group,n,Full,Body,Raw,AST,Names,PairRaw,PairNorm,both_hits
+Dev,31,0,0,0,0,0,0,0,0
+Original,10,10,10,10,10,10,10,10,10
+Format,10,0,10,0,10,10,0,10,10
+Paraphrase,10,0,0,10,10,10,0,0,0
+Alternative,10,10,10,0,0,0,0,0,0
+BothChanged,10,0,0,0,0,0,0,0,0
+WrongAnswer,10,10,10,0,0,0,0,0,0
+CrossRecord,10,10,10,10,10,10,0,0,10

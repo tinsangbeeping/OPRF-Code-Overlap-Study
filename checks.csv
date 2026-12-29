@@ -1,0 +1,11 @@
+source,entry,official_pass,extra_pass,negative_disagreements,old,new,paraphrase
+MBPP/604,reverse_words,3,100,93,' '.join,''.join,"Return the words of the supplied string in reverse order, separated by single spaces."
+MBPP/608,bell_Number,3,100,95,bell[n][0],bell[n][-1],"Given n, compute the Bell number B(n)."
+MBPP/610,remove_kth_element,3,100,103,L-1,L,Delete the item at one-based position k and keep all remaining list items in order.
+MBPP/611,max_of_nth,3,100,103,max(,min(,Find the largest entry in column N of the input matrix.
+MBPP/612,merge,3,100,101,zip(*lst),zip(*lst[::-1]),Transpose the list of pairs so that the first components and second components are grouped separately.
+MBPP/615,average_tuple,3,100,100, / , // ,"For a tuple of equally sized tuples, return the mean for each column in a list."
+MBPP/616,tuple_modulo,3,100,101,%,//,Produce a tuple containing the remainder of each left value divided by its corresponding right value.
+MBPP/629,Split,3,100,103,==,!=,"Keep only the integers divisible by two, in their original order."
+MBPP/632,move_zero,3,100,103,x + a,a + x,Place every zero after the nonzero entries while preserving their order.
+MBPP/635,heap_sort,3,100,103,len(h),len(h)-1,Return the input values arranged in ascending order.
